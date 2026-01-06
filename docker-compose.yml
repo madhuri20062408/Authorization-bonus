@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  vault-system:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8545:8545"
+    volumes:
+      - ./deployments:/app/deployments
